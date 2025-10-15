@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    background-color: #228B22; /* Green background for grass */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+#game {
+    position: relative;
+    width: 500px;
+    height: 600px;
+    background-color: #228B22; /* Grass */
+    border: 5px solid white;
+    overflow: hidden;
+}
+
+/* Road in the middle */
+#road {
+    position: absolute;
+    width: 300px;
+    height: 100%;
+    left: 100px; /* Centered in game */
+    background-color: #333;
+}
+
+/* Road divider lines */
+.line {
+    position: absolute;
+    width: 10px;
+    height: 40px;
+    left: 245px;
+    background-color: white;
+}
+
+/* Player car */
+#player {
+    position: absolute;
+    width: 50px;
+    height: 100px;
+    bottom: 50px;
+    left: 225px;
+    background-image: url('download.jpg');
+    background-size: cover;
+    z-index: 2;
+}
+
+/* Obstacle car */
+.obstacle {
+    position: absolute;
+    width: 50px;
+    height: 100px;
+    top: 0;
+    left: 225px;
+    background-image: url('istockphoto-1256522275-612x612.jpg');
+    background-size: cover;
+    z-index: 2;
+}
+
+/* Game over text */
+#gameOver {
+    position: absolute;
+    top: 250px;
+    left: 50px;
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    display: none;
+    z-index: 3;
+}
+#score {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: white;
+    font-size: 20px;
+    z-index: 3;
+}
+
